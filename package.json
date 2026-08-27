@@ -1,0 +1,32 @@
+{
+  "name": "helpmycode-core",
+  "version": "0.1.0",
+  "description": "Open-source, host-agnostic impact engine for HelpMyCode: dependency graph, reference finding, and explainable risk scoring for TypeScript/JavaScript and Python.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit -p .",
+    "lint": "eslint src test --ext .ts",
+    "test": "cross-env TS_NODE_TRANSPILE_ONLY=true mocha -r ts-node/register \"test/unit/**/*.test.ts\" --timeout 20000"
+  },
+  "dependencies": {
+    "ts-morph": "^21.0.1"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.56.0",
+    "mocha": "^10.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
